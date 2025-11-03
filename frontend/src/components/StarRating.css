@@ -1,0 +1,37 @@
+.star-rating {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.star {
+  font-size: 1.2rem;
+  color: #ddd;
+  line-height: 1;
+}
+
+.star-full {
+  color: #ffc107;
+}
+
+.star-half {
+  color: #ffc107;
+  opacity: 0.6;
+}
+
+.star-empty {
+  color: #e0e0e0;
+}
+
+.rating-value {
+  margin-left: 0.5rem;
+  font-size: 0.875rem;
+  color: #6c757d;
+}
+
+.no-rating {
+  color: #adb5bd;
+  font-style: italic;
+}
+
+

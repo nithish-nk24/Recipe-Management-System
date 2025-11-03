@@ -1,0 +1,49 @@
+.filter-input {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  transition: border-color 0.2s;
+}
+
+.filter-input:focus {
+  outline: none;
+  border-color: #80bdff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.filter-input::placeholder {
+  color: #adb5bd;
+}
+
+/* Numeric Filter Styles */
+.numeric-filter-wrapper {
+  display: flex;
+  gap: 0.25rem;
+  align-items: center;
+}
+
+.filter-operator {
+  padding: 0.5rem 0.35rem;
+  border: 1px solid #ced4da;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  background: white;
+  cursor: pointer;
+  color: #495057;
+  transition: border-color 0.2s;
+  min-width: 45px;
+}
+
+.filter-operator:focus {
+  outline: none;
+  border-color: #80bdff;
+  box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.filter-numeric {
+  flex: 1;
+  min-width: 0;
+}
+
